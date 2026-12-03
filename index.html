@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brianna Anzures</title>
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="dist/css/lightbox.css" rel="stylesheet" />
+</head>
+<body>
+<a href = "#main" class="skip">Skip to Main Content</a>    
+<header>
+    <nav class="menu">
+            <ul>
+                <li><a href = "index.html">Home</a></li>
+                <li><a href = "HILWIL.html">How I Learned What I Learned</a></li>
+                <li><a href = "A2SO.html">Ann Arbor Symphony Orchestra</a></li>
+                <li><a href = "pARTy.html">Creative Washtenaw pARTy</a></li>
+            </ul>
+        </nav>
+</header>
+
+<div class="menu_button">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<section class="top">
+    <img src="images/leaf_bug_background.png" width="100%" alt="Background photo of a leab bug">
+    <div class="topContent">
+        <h1>Brianna "Bree" Anzures</h1>
+        <p>Photographer and Multidisciplinary Artist</p>
+    </div>
+</section>
+
+<main id="mainIndex">
+    <section class="aboutMe">
+        <h2>About Me</h2>
+        <p>Hello! My name is Brianna “Bree” Anzures, from Clio, Michigan, and I am an interdisciplinary multimedia artist focused on photography, videography, sound design, performance art, and stage management. Within photography, I capture live performances (ranging from theatre, concerts, orchestras, and more!), community events, and studio photoshoots. Outside of my traditional photography, I explore escapism, sound healing, and existentialism through my multimedia work. Lastly, I have three cats and nine houseplants (and yes, they all have names).</p>
+        <img src="images/AboutMe.jpg" alt="Photo of Bree">
+    </section>
+    <section class="featuredHome">
+        <h2>Featured Work</h2>
+        <!-- event 1 -->
+        <a href = "images/HILWIL/1_highlight.jpg" data-lightbox="featuredHome">
+            <img src="images/HILWIL/1_highlight.jpg" alt="">
+        </a>
+        <!-- event 2 -->
+        <a href = "images/A2SO/1_highlight.jpg" data-lightbox="featuredHome">
+            <img src="images/A2SO/1_highlight.jpg" alt="">
+        </a>       
+        <!-- event 3 -->
+        <a href = "images/pARTy/1_highlight.jpg" data-lightbox="featuredHome">
+            <img src="images/pARTy/1_highlight.jpg" alt="">
+        </a>
+    </section>  
+</main>
+<footer>
+<form
+  action=""
+  method="POST">
+  <!-- UPDATE action WITH ACTIVE FORM -->
+  <fieldset class="contactMe">
+    <legend>Contact me</legend>
+    <label for="name_id">
+    Your Name
+    </label>
+    <input type="text" id="name_id"  placeholder="Enter Your Name" name="name">
+
+    <label for="email_id">   
+    Your Email
+    </label> 
+    <input type="email" id="email_id" name="email">
+
+    <label for="phone_id">   
+    Your Phone Number
+    </label>
+      <input type="tel" id="phone_id" name="phone" placeholder="123-456-7890"><br>
+<div></div>
+  <label for="message_id">   
+    Leave A Message
+    </label>
+      <input type="text" id="message_id" name="message">
+
+  <button type="submit">Send</button> 
+</fieldset>
+ </form>
+    <p>© <span class="year"></span> Brianna Anzures</p>
+</footer>
+<script src="js/script.js"></script>
+<script src="dist/js/lightbox-plus-jquery.js"></script>
+    <script>
+    lightbox.option({
+      'disableScrolling': true
+    })
+</script>
+</body>
+</html>
