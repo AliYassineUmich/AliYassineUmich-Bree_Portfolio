@@ -12,3 +12,14 @@ menu_button.addEventListener('click', () => {
 // Script for year taken from 
 // https://www.codexworld.com/how-to/get-current-year-to-display-dynamic-year-in-copyright-using-javascript/
 document.querySelector(".year").innerHTML = new Date().getFullYear();
+
+const observer = new IntersectionObserver((list) => {
+  list.forEach((image) => {
+    if (image.isIntersecting) {
+      image.target.classList.add('is-visible');
+    }
+  });
+
+}, { threshold: 0.2 });
+
+document.querySelectorAll('.portfolio a').forEach((image) => observer.observe(image));  
