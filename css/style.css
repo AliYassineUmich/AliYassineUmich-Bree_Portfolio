@@ -1,11 +1,54 @@
+@font-face {
+  font-family: sofia; 
+  src: url(../fonts/Sofia\ Pro\ Regular\ Az.otf);
+}
+@font-face {
+  font-family: sofia_light; 
+  src: url(../fonts/Sofia\ Pro\ Light\ Az.otf); /* CHANGE FONT or buy license if this website were to go live */
+}
+
+@font-face {
+  font-family: recoleta ; 
+  src: url(../fonts/recoleta-regulardemo.otf); /* CHANGE FONT or buy license if this website were to go live */
+}
+
 html {
-    font-family: "Figtree", ui-sans-serif, system-ui;
-    /* CHANGE FONT LATER */
+    font-family: sofia, ui-sans-serif, system-ui;
 }
 
 /* body {
-margin-bottom: 0px;
-}  */
+
+} */
+
+#mainIndex, #main {
+    padding: 0 2%;
+} 
+
+/* #main > div:first-child {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 10vh;
+    width: 100%;
+    background-color: #4D4D4D;
+    z-index: 1000;
+} */
+
+#topbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 12.5vh;
+    width: 100%;
+    z-index: 99;
+    /* background-color: #5E1617; */
+    background-image: url("../images/topbar.png");
+    background-size: 100% 100%;
+}
+
+#main {
+    padding-top: 10vh;
+}
 
 body:has(.active) {
   overflow: hidden;
@@ -15,6 +58,7 @@ body:has(.active) {
 * {
     box-sizing: border-box;
 }
+
 main {
     position: relative;  
 } 
@@ -22,17 +66,17 @@ main {
 nav {
     position: fixed;
     opacity: 0;
-    right: -400px;
-    transition: 0.5s;
+    right: -100%;
+    transition: 0.5s ease;
     background-color: white;
-    z-index: 100;
+    z-index: 10000;
     width: 80vw;
 }
 
 nav.active {
     opacity: 100%;
     right: 0px;
-    transition: 0.5s;
+    transition: 0.5s ease;
 }
 
 nav ul {
@@ -54,6 +98,7 @@ nav ul li {
 }
 
 nav ul li a {
+    font-family: sofia_light;
     align-self: center;
     text-decoration: none;
     color: black;
@@ -88,13 +133,11 @@ nav ul li:nth-child(4) {
 }
 
 #mainIndex {
-    background-image: url("../images/backgroundaboutme.png");
+    background-image: url("../images/backgroundaboutme2.png");
     background-size: cover;
 }
 
-footer { 
-    background-color: aqua;
-}
+
 .skip {
     z-index: 1000;
     background-color: yellow;
@@ -117,12 +160,14 @@ footer {
     flex-direction: column;
     justify-content: space-evenly;
     right: 5%;
-    top: 5%;
+    top: 1%;
     width: 10%;
+    height: 7%;
     max-height: 15%;
     aspect-ratio: 1 / 1;
     align-content: space-evenly;
     z-index: 1000;
+    cursor: pointer;
 }
 .menu_button span {
     display: block;
@@ -130,7 +175,7 @@ footer {
     width: 100%;
     height: 4%;
     flex-shrink: 0;
-    background-color: #F2C312;
+    background-color: #FFD36E;
     transform: translateZ(0); /* Had some issues with alignment, used gemini to fix with this line */
 }
 
@@ -168,6 +213,9 @@ footer {
     display: grid;
     grid-template-columns: 1fr;
     grid-template-rows: 1fr;
+    margin: 0;
+    background-color: #4D4D4D;
+    z-index: 100;
 }
 .top img {
     position: absolute;
@@ -175,7 +223,7 @@ footer {
     object-fit: cover;
     width: 100%;
     height: 100%;
-    z-index: -1;
+    z-index: 100;
     filter: brightness(50%);
     transform: scale(1.3);
     background-color: #4D4D4D;
@@ -185,10 +233,11 @@ footer {
     margin: 5%;
     justify-self: center;
     align-self: center;
+    z-index: 101;
 }
 
 .topContent h1 {
-    color: #FFBE3B;
+    color: #FFD36E;
     font-size: 2.5rem;
     font-weight: bold;
     text-align: center;
@@ -197,20 +246,31 @@ footer {
 .topContent p {
     color:aliceblue;
     font-size: 1.5rem;
-    font-weight: bold;
+    font-weight: light;
     text-align: center;
 }
 
+#main h1 {
+    margin-top: 3vh;
+}
+
+#main p {
+ margin: 5vh 0;
+}
+
 h1 {
-    font-size: 3rem;
+    font-size: 2.5rem;
+    font-family: recoleta;
 }
 
 h2 {
     font-size: 3rem;
+    font-family: recoleta;
 }
 
 p {
     font-size: 1.5rem;
+    padding: 3%;
 }
 
 .aboutMe {
@@ -225,10 +285,14 @@ p {
     padding: 1%;
 }
 
-.aboutMe p {
+.aboutMe p:first-of-type {
     grid-column: 1 / -1;
     grid-row: 3 / span 3;
-    padding: 5%;
+}
+
+.aboutMe p:nth-of-type(2) {
+    grid-column: 1 / -1;
+    grid-row: 7 / span 3;
 }
 
 .aboutMe img {
@@ -245,22 +309,157 @@ p {
     flex-direction: column;
     margin: 5% 5% 0 5%;
 }
+
+.featuredHome img {
+    margin: 10px 0;
+}
+
 .featuredHome img:hover, .featuredHome img:focus {
     transform: scale(1.01);
     transition-duration: 0.3s;
     z-index: 10;
+    box-shadow: sandybrown 5px 7px;
+    border-radius: 3px;
 }
 
 img {
     transition-duration: 0.2s;
 }
 
-.featuredHome img {
-    margin: 10px 0;
-    box-shadow: sandybrown 5px 7px;
-    border-radius: 3px;
-}
-
 #mainIndex section {
     border-top: grey 1px solid;
 } 
+
+.portfolio {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    background-image: url("../images/portfoliobackground.png");
+    background-size: cover;
+    padding-bottom: 10%;
+    overflow-x: clip;
+    max-width: 100%;
+}
+
+.portfolio a {
+    width: 50%;
+    opacity: 0;
+    transition: opacity 0.3s ease-out, transform 0.6s ease-out;
+}
+
+.portfolio a:nth-child(2n) {
+    transform: translateX(50px);
+    overflow-x: clip;
+}
+
+.portfolio a:nth-child(2n+1) {
+    transform: translateX(-50px);
+    overflow-x: clip;
+}
+
+.portfolio a.is-visible {
+    opacity: 1;
+    transform: translateX(0);   
+}
+
+.portfolio a img{
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.portfolio a:nth-child(2n) {
+    width: 50%;
+    padding-top: 50px;
+}
+
+.portfolio a img:hover, .portfolio a img:focus {
+    transition-duration: 0.3s;
+    z-index: 10;
+}
+
+.portfolio a img:hover, .portfolio a img:focus {
+    transform: scale(1.1);
+    transition-duration: 0.3s;
+    z-index: 10;
+}
+
+#credits {
+    font-style: italic;
+}
+
+footer { 
+    padding: 5%;
+    padding-bottom: 0;
+    background-image: url("../images/contactme.png");
+    background-size: cover;
+    color: #65245C ;
+        /* display: grid;
+    grid-template-columns: 1fr auto */
+}
+
+.contactMe {
+    /* grid-row: 1;
+    grid-column: 1/span 1; */
+    display: grid;
+    grid-auto-rows: minmax(0, 1fr);
+    width: 50%;
+    margin-bottom: 5%;
+}
+
+/* footer p {
+    grid-column: 2/span 1;    
+    width: 100%;
+    height: 50%;
+    left: 50%;
+    margin-left: 5%;
+    font-size: 1.3rem;
+} */
+
+.contactMe legend {
+    font-size: 2rem;
+}
+
+.prompt, button {
+    margin: 3%;
+}
+
+.contactMe section {
+    display: grid;
+    margin: 0;
+    padding: 0;
+}
+
+label {
+    grid-row: 100%;
+    align-self: end;
+}
+
+input {
+    background-color: antiquewhite;
+    height: 2rem;
+    border: black solid 3px;
+    border-radius: 10px;
+    max-width: 40vw;
+}
+
+button {
+    width: 60%;
+    max-width: 5rem;
+    height: 50%;
+    max-height: 2rem;
+    justify-self: left;
+    align-self: end;
+    background-color: #BC2A2A;
+    color: antiquewhite;
+    font-weight: bold;
+    border: black solid 3px;
+    border-radius: 5px;
+}
+
+#message_id {
+    height: 100%;
+    width: 120%;
+    max-width: 50vw;
+}
+

@@ -28,9 +28,9 @@
 </div>
 
 <main id="main">
-
+<div id="topbar"></div>
+<h1>How I Learned What I Learned 2026</h1>
     <section class="featured">
-    <h1>How I Learned What I Learned 2026</h1>
         <a href = "images/HILWIL/1_highlight.jpg" data-lightbox="featured">
             <img src="images/HILWIL/1_highlight.jpg" alt="">
         </a>
@@ -80,36 +80,44 @@
         <a href = "images/HILWIL/15.jpg" data-lightbox="portfolio">
             <img src="images/HILWIL/15.jpg" alt="">
         </a>
+        <p id="credits"><strong>Credits:</strong> Anita Stewart – Scenic Designer, Loyce Arthur – Costume Designer, Betsy Chester – Lighting Designer, German Martinez – Sound Designer, Denise Cardarelli – Production Stage Manager</p>
     </section>
-    <p><strong>Credits:</strong>Anita Stewart – Scenic Designer, Loyce Arthur – Costume Designer, Betsy Chester – Lighting Designer, German Martinez – Sound Designer, Denise Cardarelli – Production Stage Manager</p>
 </main>
 
 <footer>
+<!-- <p>If you have any inquiries or events you'd like a photographer for, I'd love to hear about it!</p> -->
 <form
   action=""
   method="POST">
   <!-- UPDATE action WITH ACTIVE FORM -->
   <fieldset class="contactMe">
     <legend>Contact me</legend>
+    <section class="prompt">
     <label for="name_id">
     Your Name
     </label>
     <input type="text" id="name_id"  placeholder="Enter Your Name" name="name">
+    </section>
 
+    <section class="prompt">
     <label for="email_id">   
     Your Email
     </label> 
-    <input type="email" id="email_id" name="email">
-
+    <input type="email" id="email_id" placeholder="JaneDoe@email.com" name="email">
+    </section>
+    
+    <section class="prompt">
     <label for="phone_id">   
     Your Phone Number
     </label>
-      <input type="tel" id="phone_id" name="phone" placeholder="123-456-7890"><br>
-<div></div>
-  <label for="message_id">   
+    <input type="tel" id="phone_id" name="phone" placeholder="123-456-7890"><br>
+    </section>
+    <section class="prompt">
+    <label for="message_id">   
     Leave A Message
     </label>
-      <input type="text" id="message_id" name="message">
+    <input type="text" id="message_id" name="message">
+    </section>
 
   <button type="submit">Send</button> 
 </fieldset>
@@ -123,3 +131,5 @@
       'disableScrolling': true
     })
 </script>
+</body>
+</html>

@@ -9,8 +9,9 @@
     <link href="dist/css/lightbox.css" rel="stylesheet" />
 </head>
 <body>
-<a href = "#main" class="skip">Skip to Main Content</a>    
+<a href = "#mainIndex" class="skip">Skip to Main Content</a>    
 <header>
+    <div></div>
     <nav class="menu">
             <ul>
                 <li><a href = "index.html">Home</a></li>
@@ -34,11 +35,12 @@
         <p>Photographer and Multidisciplinary Artist</p>
     </div>
 </section>
-
+<div id="topbar"></div>
 <main id="mainIndex">
     <section class="aboutMe">
         <h2>About Me</h2>
-        <p>Hello! My name is Brianna “Bree” Anzures, from Clio, Michigan, and I am an interdisciplinary multimedia artist focused on photography, videography, sound design, performance art, and stage management. Within photography, I capture live performances (ranging from theatre, concerts, orchestras, and more!), community events, and studio photoshoots. Outside of my traditional photography, I explore escapism, sound healing, and existentialism through my multimedia work. Lastly, I have three cats and nine houseplants (and yes, they all have names).</p>
+        <p>Hello! My name is Brianna “Bree” Anzures, from Clio, Michigan, and I am an interdisciplinary multimedia artist focused on photography, videography, sound design, performance art, and stage management.</p>
+        <p>Within photography, I capture live performances (ranging from theatre, concerts, orchestras, and more!), community events, and studio photoshoots. Outside of my traditional photography, I explore escapism, sound healing, and existentialism through my multimedia work. Lastly, I have three cats and nine houseplants (and yes, they all have names).</p>
         <img src="images/AboutMe.JPG" alt="Photo of Bree">
     </section>
     <section class="featuredHome">
@@ -57,32 +59,41 @@
         </a>
     </section>  
 </main>
+
 <footer>
+<!-- <p>If you have any inquiries or events you'd like a photographer for, I'd love to hear about it!</p> -->
 <form
   action=""
   method="POST">
   <!-- UPDATE action WITH ACTIVE FORM -->
   <fieldset class="contactMe">
     <legend>Contact me</legend>
+    <section class="prompt">
     <label for="name_id">
     Your Name
     </label>
     <input type="text" id="name_id"  placeholder="Enter Your Name" name="name">
+    </section>
 
+    <section class="prompt">
     <label for="email_id">   
     Your Email
     </label> 
-    <input type="email" id="email_id" name="email">
-
+    <input type="email" id="email_id" placeholder="JaneDoe@email.com" name="email">
+    </section>
+    
+    <section class="prompt">
     <label for="phone_id">   
     Your Phone Number
     </label>
-      <input type="tel" id="phone_id" name="phone" placeholder="123-456-7890"><br>
-<div></div>
-  <label for="message_id">   
+    <input type="tel" id="phone_id" name="phone" placeholder="123-456-7890"><br>
+    </section>
+    <section class="prompt">
+    <label for="message_id">   
     Leave A Message
     </label>
-      <input type="text" id="message_id" name="message">
+    <input type="text" id="message_id" name="message">
+    </section>
 
   <button type="submit">Send</button> 
 </fieldset>
