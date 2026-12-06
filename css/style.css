@@ -69,7 +69,7 @@ nav {
     right: -100%;
     transition: 0.5s ease;
     background-color: white;
-    z-index: 10000;
+    z-index: 999;
     width: 80vw;
 }
 
@@ -77,6 +77,9 @@ nav.active {
     opacity: 100%;
     right: 0px;
     transition: 0.5s ease;
+}
+body:has(.active) main a {
+    pointer-events: none;
 }
 
 nav ul {
@@ -166,7 +169,7 @@ nav ul li:nth-child(4) {
     max-height: 15%;
     aspect-ratio: 1 / 1;
     align-content: space-evenly;
-    z-index: 10000;
+    z-index: 1000;
     cursor: pointer;
 }
 .menu_button span {
