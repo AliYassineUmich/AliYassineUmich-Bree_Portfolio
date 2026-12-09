@@ -22,4 +22,5 @@ const observer = new IntersectionObserver((list) => {
 
 }, { threshold: 0.2 });
 
-document.querySelectorAll('.portfolio a').forEach((image) => observer.observe(image));  
+document.querySelectorAll('.portfolio a').forEach((image) => observer.observe(image));
+document.querySelectorAll('.aboutMe img').forEach((image) => observer.observe(image));    

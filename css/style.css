@@ -16,9 +16,9 @@ html {
     font-family: sofia, ui-sans-serif, system-ui;
 }
 
-/* body {
-
-} */
+body {
+    overflow-x: hidden;
+} 
 
 #mainIndex, #main {
     padding: 0 2%;
@@ -332,7 +332,10 @@ img {
 #mainIndex section {
     border-top: grey 1px solid;
 } 
-
+h1 {
+    border-bottom: grey 1px solid;
+    margin-bottom: 3%;
+}
 .portfolio {
     display: flex;
     flex-wrap: wrap;
@@ -397,8 +400,6 @@ footer {
     background-image: url("../images/contactmeW.webp");
     background-size: cover;
     color: #65245C ;
-        /* display: grid;
-    grid-template-columns: 1fr auto */
 }
 
 .contactMe {
@@ -466,3 +467,141 @@ button {
     max-width: 50vw;
 }
 
+@media screen and (min-width: 600px) {
+.aboutMe {
+    width: 100%;
+}
+
+.aboutMe h2 {
+    margin-top: 5%;
+    grid-column: 1 / span -1;
+    grid-row: 1;
+}
+
+.aboutMe p:first-of-type {
+    grid-column: 1 / span 3;
+    grid-row: 2 / span 3;
+}
+
+.aboutMe p:nth-of-type(2) {
+    grid-column: 1 / -1;
+    grid-row: 4 / span 3;
+}
+
+.aboutMe img {
+    grid-column: 4 / 6;
+    grid-row: 1 / span 3;
+    width: 90%;
+    margin: 3%;
+    opacity: 0;
+    transform: translateX(50px);
+    transition: opacity 0.5s ease-out, transform 0.8s ease-out;
+}
+
+.aboutMe img.is-visible {
+    opacity: 1;
+    transform: translateX(0);   
+}
+
+.menu_button {
+    width: 7%;
+}
+
+input {
+    max-width: 30vw;
+}
+
+}
+
+@media screen and (min-width: 800px) {
+.aboutMe {
+    width: 50%;
+}
+
+.aboutMe img {
+    position: absolute;
+    aspect-ratio: 4 / 3;
+    display: block;
+    align-self: top;
+    width: 70%;
+    right: -10%;
+    margin: 3%;
+    max-height: 50%;
+    object-fit: contain;
+    border: 0;
+    border-radius: 0;
+}
+
+.aboutMe p:first-of-type {
+    grid-column: 1 /  -1;
+    grid-row: 2 / span 3;
+}
+
+.aboutMe p:nth-of-type(2) {
+    grid-column: 1 / -1;
+    grid-row: 5 / span 3;
+}
+
+.featuredHome {
+    display: grid;
+    gap: 5px;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.featuredHome h2{
+    grid-row: 1;
+    grid-column: 1/-1;
+}
+
+.featuredHome a img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+}
+
+input {
+    max-width: 20vw;
+}
+
+.featured a img {
+    border: #65245C solid 3px;
+    padding: 2px;
+    object-fit: cover;
+}
+
+.featured > a {
+    display: block;
+    margin: auto;
+    width: 50vw;
+    margin: auto;
+}
+
+.portfolio a {
+    width: 33%;
+}
+
+.portfolio a:nth-child(2n+1), .portfolio a:nth-child(2n)  {
+    width: 32%;
+    margin: 3px;
+}
+
+.portfolio a:nth-child(3n+1) {
+    padding-top: 0px;
+}
+
+.portfolio a:nth-child(3n+2) {
+    padding-top: 50px;
+}
+
+.portfolio a:nth-child(3n+3) {
+    padding-top: 0px;
+}
+
+#topbar {
+    height: 15vh;
+}
+}
+/* @media (prefers-reduced-motion: reduce) {
+    
+} */
