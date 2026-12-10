@@ -602,6 +602,9 @@ input {
     height: 15vh;
 }
 }
-/* @media (prefers-reduced-motion: reduce) {
-    
-} */
+
+@media (prefers-reduced-motion: reduce) {
+.skip:focus, nav, nav.active, nav ul li a, nav ul li a:hover, nav ul li a:focus, .menu_button span:first-child, .menu_button span:last-child, .menu_button.active :first-child, .menu_button.active span:last-child, .featuredHome img:hover, .featuredHome img:focus, img, .portfolio a, .portfolio a img:hover, .portfolio a img:focus, .aboutMe img {
+    transition-duration: 0s; 
+}
+}
